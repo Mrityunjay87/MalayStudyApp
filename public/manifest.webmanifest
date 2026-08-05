@@ -1,0 +1,9 @@
+{
+  "name": "Malay Study App",
+  "short_name": "MalayStudy",
+  "description": "Story-led GK and English learning",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f5ee",
+  "theme_color": "#17223b"
+}
