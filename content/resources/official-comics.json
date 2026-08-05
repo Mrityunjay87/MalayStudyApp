@@ -1,0 +1,46 @@
+{
+  "lastReviewed": "2026-08-05",
+  "policy": "Store metadata and official links only unless a resource has an explicit redistribution licence.",
+  "resources": [
+    {
+      "id": "cbse-ncert-curriculum-comics",
+      "title": "CBSE–NCERT Curriculum Comics",
+      "authority": "Ministry of Education / CBSE / NCERT / DIKSHA",
+      "url": "https://diksha.gov.in/",
+      "coverage": "100+ curriculum-aligned comics for NCERT chapters, Classes 3–12",
+      "integration": "External official link and topic mapping"
+    },
+    {
+      "id": "cbse-ebooks",
+      "title": "CBSE E-Books and Support Material",
+      "authority": "CBSE Academic",
+      "url": "https://cbseacademic.nic.in/publication_ebooks.html",
+      "coverage": "Official e-books, activity books and support material",
+      "integration": "External official link"
+    },
+    {
+      "id": "rashtriya-epustakalaya",
+      "title": "Rashtriya e-Pustakalaya",
+      "authority": "Department of School Education and Literacy / National Book Trust",
+      "url": "https://ndl.education.gov.in/home",
+      "coverage": "Comics, history, culture, biographies and multilingual reading",
+      "integration": "External library link"
+    },
+    {
+      "id": "mann-ki-baat-comics",
+      "title": "Mann Ki Baat – Stories of Change",
+      "authority": "Ministry of Culture",
+      "url": "https://amritkaal.nic.in/mann-ki-baat",
+      "coverage": "Civic action, inspiring people and communities across India",
+      "integration": "External official link"
+    },
+    {
+      "id": "unicef-life-skills-comics",
+      "title": "Self-Esteem and Life Skills Comic Books",
+      "authority": "UNICEF / DIKSHA",
+      "url": "https://www.unicef.org/india/reports/self-esteem-and-life-skills-comic-books",
+      "coverage": "Self-esteem, decision-making and adolescent life skills",
+      "integration": "External official link"
+    }
+  ]
+}
