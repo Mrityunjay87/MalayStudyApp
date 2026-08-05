@@ -1,0 +1,31 @@
+:root { font-family: Inter, ui-sans-serif, system-ui, sans-serif; color: #17223b; background: #f8f5ee; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+button, a { font: inherit; }
+main { max-width: 1180px; margin: 0 auto; padding: 40px 24px 80px; }
+.hero { min-height: 560px; display: grid; grid-template-columns: 1.25fr .75fr; gap: 48px; align-items: center; }
+h1 { max-width: 760px; margin: 10px 0 20px; font-size: clamp(3.2rem, 7vw, 6.6rem); line-height: .92; letter-spacing: -.07em; }
+h2 { margin: 8px 0 12px; font-size: 2rem; letter-spacing: -.04em; }
+h3 { margin: 14px 0 8px; font-size: 1.25rem; }
+p { color: #5d6472; line-height: 1.65; }
+.eyebrow { color: #c6532f; font-size: .78rem; font-weight: 800; letter-spacing: .13em; text-transform: uppercase; }
+.actions { display: flex; gap: 12px; margin-top: 28px; }
+button { border: 0; border-radius: 999px; padding: 14px 22px; color: white; background: #17223b; font-weight: 750; cursor: pointer; }
+button.secondary { color: #17223b; background: transparent; border: 1px solid #c9c4b9; }
+.story-card { padding: 32px; border-radius: 30px; background: #f0a44b; box-shadow: 0 24px 70px rgba(84, 55, 20, .16); transform: rotate(2deg); }
+.story-card span { font-weight: 800; text-transform: uppercase; font-size: .75rem; letter-spacing: .12em; }
+.story-card p { color: #49351d; }
+.section-heading { display: flex; justify-content: space-between; align-items: end; gap: 32px; margin: 60px 0 24px; }
+.section-heading p { max-width: 480px; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+article { min-height: 230px; padding: 24px; border: 1px solid #ded9cf; border-radius: 24px; background: rgba(255,255,255,.6); transition: transform .2s ease; }
+article:hover { transform: translateY(-5px); }
+.icon { font-size: 2rem; }
+a { color: #c6532f; font-weight: 750; text-decoration: none; }
+.progress { margin-top: 70px; padding: 32px; border-radius: 30px; background: #1d6b5b; color: white; display: flex; align-items: center; justify-content: space-between; gap: 30px; }
+.progress .eyebrow { color: #f4c67c; }
+.metrics { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; }
+.metrics div { display: flex; flex-direction: column; }
+.metrics strong { font-size: 2.2rem; }
+.metrics span { color: #d4e6e1; font-size: .85rem; }
+@media (max-width: 800px) { .hero { grid-template-columns: 1fr; padding-top: 40px; } .grid { grid-template-columns: 1fr; } .section-heading, .progress { display: block; } .metrics { margin-top: 26px; grid-template-columns: repeat(2, 1fr); } }

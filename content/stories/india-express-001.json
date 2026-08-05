@@ -1,0 +1,28 @@
+{
+  "id": "india-express-001",
+  "title": "Malay and the Five Gates of India",
+  "world": "India Express",
+  "status": "draft",
+  "durationMinutes": 10,
+  "gkFacts": [
+    "New Delhi is the capital of India.",
+    "Rajasthan is the largest Indian state by area.",
+    "The Godavari is the longest river flowing entirely within India.",
+    "The Bengal tiger is India's national animal.",
+    "The Indian peacock is India's national bird.",
+    "The Taj Mahal is in Agra and was built by Shah Jahan."
+  ],
+  "fictionalElements": [
+    "A golden bird delivers the mission.",
+    "Each correct answer opens a magical gate."
+  ],
+  "english": {
+    "vocabulary": ["capital", "largest", "national", "monument", "discover"],
+    "skills": ["proper nouns", "sequence", "listening comprehension"]
+  },
+  "questions": [
+    { "type": "free_recall", "prompt": "What is the capital of India?", "answer": "New Delhi" },
+    { "type": "mcq", "prompt": "Which is India's largest state by area?", "options": ["Maharashtra", "Rajasthan", "Uttar Pradesh", "Madhya Pradesh"], "answer": "Rajasthan" },
+    { "type": "real_or_imaginary", "prompt": "A golden bird opened the gate.", "answer": "imaginary" }
+  ]
+}
