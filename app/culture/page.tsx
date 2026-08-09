@@ -1,6 +1,7 @@
 'use client';
 
 import { useMemo, useState } from 'react';
+import PastExamCulture from '../../components/PastExamCulture';
 
 type Category = 'All' | 'Folk Art' | 'Dance' | 'Music';
 
@@ -20,7 +21,6 @@ const items: CultureItem[] = [
   { name: 'Gond Painting', category: 'Folk Art', region: 'Central India', emoji: '🌿', fact: 'A visual tradition associated with Gond communities, often transforming animals, trees and legends into patterned forms.', clue: 'Dots, lines, nature · Central India' },
   { name: 'Phad Painting', category: 'Folk Art', region: 'Rajasthan', emoji: '📜', fact: 'A long painted scroll tradition from Rajasthan used to narrate stories of local deities and heroes.', clue: 'Story scroll · Rajasthan' },
   { name: 'Kalamkari', category: 'Folk Art', region: 'Andhra Pradesh / Telangana', emoji: '✍️', fact: 'A textile art tradition whose name refers to pen work; designs are drawn or block-printed on fabric.', clue: 'Pen on cloth · Andhra/Telangana' },
-
   { name: 'Bharatanatyam', category: 'Dance', region: 'Tamil Nadu', emoji: '💃', fact: 'A major Indian classical dance tradition from Tamil Nadu combining pure dance, expression and dramatic storytelling.', clue: 'Classical · Tamil Nadu' },
   { name: 'Kathak', category: 'Dance', region: 'North India', emoji: '🕺', fact: 'A classical dance tradition strongly associated with North India, known for rhythmic footwork, spins and storytelling.', clue: 'Footwork and spins · North India' },
   { name: 'Kathakali', category: 'Dance', region: 'Kerala', emoji: '🎭', fact: 'A classical dance-drama tradition of Kerala noted for elaborate make-up, costumes, gestures and epic stories.', clue: 'Painted faces · Kerala' },
@@ -31,7 +31,6 @@ const items: CultureItem[] = [
   { name: 'Ghoomar', category: 'Dance', region: 'Rajasthan', emoji: '🌀', fact: 'A folk dance of Rajasthan known for graceful circular movements and swirling traditional dress.', clue: 'Swirling skirts · Rajasthan' },
   { name: 'Nati', category: 'Dance', region: 'Himachal Pradesh', emoji: '🏔️', fact: 'A well-known folk dance of Himachal Pradesh characterized by gentle rhythmic group movement.', clue: 'Hills · Himachal Pradesh' },
   { name: 'Chhau', category: 'Dance', region: 'Odisha / Jharkhand / West Bengal', emoji: '🥁', fact: 'A vigorous dance tradition with martial movement; some styles use distinctive masks.', clue: 'Martial movement · Eastern India' },
-
   { name: 'Hindustani Music', category: 'Music', region: 'North India', emoji: '🎶', fact: 'One of India’s two broad classical music traditions, historically associated mainly with northern India.', clue: 'North Indian classical' },
   { name: 'Carnatic Music', category: 'Music', region: 'South India', emoji: '🎼', fact: 'One of India’s two broad classical music traditions, associated mainly with southern India.', clue: 'South Indian classical' },
   { name: 'Baul', category: 'Music', region: 'Bengal', emoji: '🎵', fact: 'Baul performers are poet-musicians of Bengal whose songs combine music, movement and spiritual expression.', clue: 'Ektara · Bengal' },
@@ -86,22 +85,18 @@ export default function CulturePage() {
   return (
     <main style={{maxWidth:1180,margin:'0 auto',padding:'30px 22px 80px'}}>
       <a href="../" style={{fontWeight:850,color:'#17223b',textDecoration:'none'}}>← Back to Malay’s Story Trail</a>
-
       <section style={{padding:'55px 0 28px'}}>
         <span className="eyebrow">Indian Culture · GK Priority</span>
         <h1 style={{fontSize:'clamp(3rem,7vw,6rem)',maxWidth:950}}>Folk art, dance & music of India.</h1>
         <p style={{maxWidth:820,fontSize:'1.12rem'}}>A quick-study cultural map for today’s test: learn the art form, state or region, one memory clue, and then test recall.</p>
       </section>
-
       <section style={{padding:'22px',borderRadius:26,background:'#1d6b5b',color:'white',marginBottom:28}}>
         <strong style={{fontSize:'1.25rem'}}>Fast test strategy</strong>
         <p style={{color:'#e3f1ed',marginBottom:0}}>First remember the pairs: <b>form ↔ state</b>. Then remember one visual or sound clue. Example: Garba ↔ Gujarat ↔ circle dance.</p>
       </section>
-
       <div style={{display:'flex',gap:8,flexWrap:'wrap',margin:'22px 0'}}>
         {(['All','Folk Art','Dance','Music'] as Category[]).map(c => <button key={c} onClick={()=>setFilter(c)} style={{background:filter===c?'#17223b':'#fff',color:filter===c?'#fff':'#17223b',border:'1px solid #d8d1c6'}}>{c}</button>)}
       </div>
-
       <section style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(240px,1fr))',gap:16}}>
         {visible.map(item => (
           <article key={item.name} style={{padding:22,borderRadius:22,background:'#fff',border:'1px solid #ded9cf',minHeight:245}}>
@@ -114,7 +109,6 @@ export default function CulturePage() {
           </article>
         ))}
       </section>
-
       <section style={{marginTop:54,padding:'clamp(24px,5vw,46px)',borderRadius:30,background:'#fff',border:'1px solid #ded9cf'}}>
         <span className="eyebrow">8-question quick test</span>
         <h2 style={{fontSize:'clamp(2rem,5vw,3.4rem)'}}>Question {quizIndex + 1}: {current.q}</h2>
@@ -130,7 +124,7 @@ export default function CulturePage() {
           <button onClick={next}>{quizIndex === questions.length - 1 ? 'Restart test' : 'Next question'}</button>
         </div>}
       </section>
-
+      <PastExamCulture />
       <section style={{marginTop:44}}>
         <span className="eyebrow">Official learning sources</span>
         <h2>Go deeper after the test</h2>
