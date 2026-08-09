@@ -16,16 +16,13 @@ export default function Home() {
     <>
       <LearningApp />
       <div style={{ position: 'fixed', right: 18, bottom: 18, display: 'grid', gap: 10, zIndex: 50 }}>
-        <Link
-          href="/culture"
-          style={{ ...floatingLinkStyle, background: '#1d6b5b' }}
-        >
+        <Link href="/river" style={{ ...floatingLinkStyle, background: '#246b8e' }}>
+          River Island GK
+        </Link>
+        <Link href="/culture" style={{ ...floatingLinkStyle, background: '#1d6b5b' }}>
           Indian Culture GK
         </Link>
-        <Link
-          href="/comics"
-          style={{ ...floatingLinkStyle, background: '#e6753f' }}
-        >
+        <Link href="/comics" style={{ ...floatingLinkStyle, background: '#e6753f' }}>
           Read NCERT Comics
         </Link>
       </div>
